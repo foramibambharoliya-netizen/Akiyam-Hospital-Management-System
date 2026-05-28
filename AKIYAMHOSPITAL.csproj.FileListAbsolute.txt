@@ -1,0 +1,208 @@
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+D:\forami\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+E:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.main.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Appintment.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.CancelAppointment.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medicalhistory.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Appintment.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.CancelAppointment.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.main.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medicalhistory.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medication.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Appintment.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.CancelAppointment.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.main.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medicalhistory.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medication.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff.resources
+D:\SS\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.phy_session.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Bill.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.appointment_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.cancel_appoin_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medication_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medi_history_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.psy_session_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service_report.resources
+D:\het\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_report.resources
+F:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+F:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+F:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.appointment_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Bill.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.cancel_appoin_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medi_history_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.phy_session.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.psy_session_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_report.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.about_us.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.contact_us.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.change_password.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login2.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.stafflogin.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\Interop.Crystal.dll
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AxInterop.Crystal.dll
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\Interop.Crystal.dll
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AxInterop.Crystal.dll
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.ResolveComReference.cache
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_mdi.resources
+D:\akiyam hospital project\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff1.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\Interop.Crystal.dll
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AxInterop.Crystal.dll
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.ResolveComReference.cache
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\Interop.Crystal.dll
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AxInterop.Crystal.dll
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.about_us.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Appintment.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.appointment_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Bill.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.CancelAppointment.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.cancel_appoin_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.change_password.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.contact_us.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login2.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.main.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medicalhistory.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medi_history_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.phy_session.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.psy_session_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff1.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.stafflogin.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_mdi.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_report.resources
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
+D:\het\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exit.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe.config
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\Interop.Crystal.dll
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AxInterop.Crystal.dll
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.ResolveComReference.cache
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exe
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.pdb
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.exe
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AKIYAMHOSPITAL.pdb
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\Interop.Crystal.dll
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\bin\Debug\AxInterop.Crystal.dll
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csprojResolveAssemblyReference.cache
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.about_us.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Appintment.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.appointment_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Bill.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.CancelAppointment.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.cancel_appoin_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.change_password.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.contact_us.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.doctor_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.exit.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Form1.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.information.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.login2.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.main.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medicalhistory.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.medi_history_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.patient_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.payment_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.phy_session.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.Properties.Resources.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.psy_session_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.service_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff1.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.stafflogin.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_mdi.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.staff_report.resources
+D:\Admin\AKIYAMHOSPITAL\AKIYAMHOSPITAL\obj\Debug\AKIYAMHOSPITAL.csproj.GenerateResource.Cache
